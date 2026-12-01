@@ -30,24 +30,6 @@
     "mz:is_current":1,
     "mz:max_zoom":11.0,
     "mz:min_zoom":8.0,
-    "name:ara_x_preferred":[
-        "\u0645\u0642\u0627\u0637\u0639\u0629 \u0641\u064a\u064a\u0646\u062a\u064a\u0627\u0646"
-    ],
-    "name:bel_x_preferred":[
-        "\u0412\u2019\u0435\u043d\u0446\u044c\u044f\u043d"
-    ],
-    "name:ben_x_preferred":[
-        "\u09ad\u09bf\u09af\u09bc\u09c7\u09a8\u099a\u09be\u09a8 \u09aa\u09cd\u09b0\u09bf\u09ab\u09c7\u0995\u099a\u09be\u09b0"
-    ],
-    "name:ceb_x_preferred":[
-        "Vientiane Prefecture"
-    ],
-    "name:ceb_x_variant":[
-        "Biyentiyan"
-    ],
-    "name:deu_x_preferred":[
-        "Pr\u00e4fektur Vientiane"
-    ],
     "name:ell_x_preferred":[
         "\u0392\u03b9\u03b5\u03bd\u03c4\u03b9\u03ac\u03bd"
     ],
@@ -58,68 +40,20 @@
         "Vientiane Prefecture",
         "Vientiane"
     ],
-    "name:epo_x_preferred":[
-        "Prefektejo Vjentiano"
-    ],
-    "name:fas_x_preferred":[
-        "\u0645\u0646\u0637\u0642\u0647 \u0648\u06cc\u0646\u062a\u06cc\u0627\u0646"
-    ],
     "name:fra_x_preferred":[
         "Vientiane"
     ],
     "name:heb_x_preferred":[
         "\u05d5\u05d9\u05d0\u05e0\u05d8\u05d9\u05d0\u05df"
     ],
-    "name:hin_x_preferred":[
-        "\u0935\u094d\u092f\u093f\u0902\u091a\u0928 \u092a\u094d\u0930\u0936\u093e\u0938\u093f\u0924\u0915\u094d\u0937\u0947\u0924\u094d\u0930"
-    ],
     "name:hrv_x_preferred":[
         "Vientiane"
-    ],
-    "name:hun_x_preferred":[
-        "Vienti\u00e1n prefekt\u00fara"
-    ],
-    "name:ilo_x_preferred":[
-        "Bientian"
-    ],
-    "name:ind_x_preferred":[
-        "Prefektur Vientiane"
-    ],
-    "name:jpn_x_preferred":[
-        "\u30f4\u30a3\u30a8\u30f3\u30c1\u30e3\u30f3\u90fd"
-    ],
-    "name:khm_x_preferred":[
-        "\u179a\u178a\u17d2\u178b\u1792\u17b6\u1793\u17b8\u179c\u17c0\u1784\u1785\u1793\u17d2\u1791\u1793\u17cd"
-    ],
-    "name:kor_x_preferred":[
-        "\ube44\uc5d4\ud2f0\uc548 \ub3c4"
-    ],
-    "name:krj_x_preferred":[
-        "Biyentiyan"
     ],
     "name:lao_x_preferred":[
         "\u0e99\u0eb0\u0e84\u0ead\u0e99\u0eab\u0ebc\u0ea7\u0e87\u0ea7\u0ebd\u0e87\u0e88\u0eb1\u0e99"
     ],
-    "name:lit_x_preferred":[
-        "Vientiano prefekt\u016bra"
-    ],
-    "name:mon_x_preferred":[
-        "\u0412\u044c\u0435\u043d\u0442\u044c\u044f\u043d \u0442\u043e\u0439\u0440\u043e\u0433"
-    ],
-    "name:msa_x_preferred":[
-        "Prefektur Vientiane"
-    ],
     "name:nld_x_preferred":[
         "Vientiane"
-    ],
-    "name:nno_x_preferred":[
-        "Viengchan-prefekturet"
-    ],
-    "name:pam_x_preferred":[
-        "Bientian"
-    ],
-    "name:pol_x_preferred":[
-        "Prefektura Wientian"
     ],
     "name:por_x_preferred":[
         "Vientiane"
@@ -127,30 +61,12 @@
     "name:rus_x_preferred":[
         "\u0412\u044c\u0435\u043d\u0442\u044c\u044f\u043d"
     ],
-    "name:spa_x_preferred":[
-        "Vienti\u00e1n"
-    ],
-    "name:tgl_x_preferred":[
-        "Biyentiyan"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e19\u0e04\u0e23\u0e2b\u0e25\u0e27\u0e07\u0e40\u0e27\u0e35\u0e22\u0e07\u0e08\u0e31\u0e19\u0e17\u0e19\u0e4c"
-    ],
     "name:und_x_variant":[
         "\u0ea7\u0ebd\u0e87\u0e88\u0eb1\u0e99",
         "Prefecture de Vientiane"
     ],
-    "name:urd_x_preferred":[
-        "\u0648\u06cc\u0646\u062a\u06cc\u0627\u0646 \u067e\u0631\u06cc\u0641\u06cc\u06a9\u0686\u0631"
-    ],
     "name:war_x_preferred":[
         "Vientiane"
-    ],
-    "name:war_x_variant":[
-        "Biyentiyan"
-    ],
-    "name:zho_x_preferred":[
-        "\u6c38\u73cd\u5e02"
     ],
     "ne:abbrev":"",
     "ne:adm0_a3":"LAO",
@@ -233,12 +149,12 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fips:code":"LA27",
-        "gn:id":1904618,
+        "gn:id":1652238,
         "gp:id":20070164,
         "hasc:id":"LA.VI",
         "iso:code":"LA-VI",
         "qs_pg:id":348940,
-        "wd:id":"Q390377",
+        "wd:id":"Q720066",
         "wk:page":"Vientiane Prefecture"
     },
     "wof:concordances_official":"iso:code",
@@ -261,7 +177,7 @@
     "wof:lang_x_spoken":[
         "lao"
     ],
-    "wof:lastmodified":1695884804,
+    "wof:lastmodified":1796118347,
     "wof:name":"Vientiane",
     "wof:parent_id":85632241,
     "wof:placetype":"region",
